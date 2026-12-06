@@ -699,7 +699,7 @@ int main() {
 ### Output Unguided 1 :
 
 ##### Output 1
-![Screenshot Output Unguided 1_1](https://github.com/mahardhikaputra469-dotcom/Mahardhika_Putra_Azlian/blob/main/laprak%209/soal%20modul%201/output%201.png)
+![Screenshot Output Unguided 1_1](https://github.com/mahardhikaputra469-dotcom/Mahardhika_Putra_Azlian/blob/main/laprak%209/soal%201/Output%20Soal%201.png)
 
 
 penjelasan unguided 1 Pada soal pertama, dibuat ADT Binary Search Tree menggunakan Linked List untuk menyimpan dan mengatur data. Setiap Node memiliki nilai, pointer kiri, dan pointer kanan. Data yang lebih kecil ditempatkan di sebelah kiri, sedangkan data yang lebih besar ditempatkan di sebelah kanan.
@@ -852,7 +852,7 @@ int main() {
 ### Output Unguided 2 :
 
 ##### Output 1
-![Screenshot Output Unguided 2_1](https://github.com/mahardhikaputra469-dotcom/Mahardhika_Putra_Azlian/blob/main/laprak%209/Soal%202/Output%20soal%202.png)
+![Screenshot Output Unguided 2_1](https://github.com/mahardhikaputra469-dotcom/Mahardhika_Putra_Azlian/blob/main/laprak%209/soal%202/Output%20Soal%202.png)
 
 
 penjelasan unguided 2 Pada soal kedua, ditambahkan fungsi rekursif untuk menghitung jumlah Node, menjumlahkan seluruh nilai Node, dan mengetahui kedalaman maksimal pada Binary Search Tree. Dengan fungsi tersebut, informasi di dalam tree dapat dihitung secara otomatis.
@@ -1024,7 +1024,7 @@ int main() {
 ### Output Unguided 3 :
 
 ##### Output 1
-![Screenshot Output Unguided 3_1](https://github.com/mahardhikaputra469-dotcom/Mahardhika_Putra_Azlian/blob/main/laprak%209/Soal%203/Output%20soal%203.png)
+![Screenshot Output Unguided 3_1](https://github.com/mahardhikaputra469-dotcom/Mahardhika_Putra_Azlian/blob/main/laprak%209/soal%203/Output%20Soal%203.png)
 
 penjelasan unguided 3 Pada soal ketiga, dibuat fungsi untuk menampilkan isi Binary Search Tree menggunakan metode Pre-Order dan Post-Order. Pre-Order mengunjungi akar, kiri, lalu kanan, sedangkan Post-Order mengunjungi kiri, kanan, lalu akar.
 
