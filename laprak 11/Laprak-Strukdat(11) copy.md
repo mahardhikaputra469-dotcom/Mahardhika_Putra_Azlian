@@ -1593,7 +1593,7 @@ int main() {
 ### Output Unguided 1 :
 
 ##### Output 1
-![Screenshot Output Unguided 1_1](https://github.com/mahardhikaputra469-dotcom/Mahardhika_Putra_Azlian/blob/main/laprak%209/soal%20modul%201/output%201.png)
+![Screenshot Output Unguided 1_1](https://github.com/mahardhikaputra469-dotcom/Mahardhika_Putra_Azlian/blob/main/laprak%2011/ungided%201/ungiuded%201%20output.png)
 
 
 penjelasan unguided 1 Berdasarkan implementasi program, Multi Linked List digunakan untuk mengelola data induk yang memiliki beberapa data anak. Program ini menerapkan operasi insert, delete, pencarian, perhitungan jumlah elemen, dan penghapusan seluruh data menggunakan pointer. Dengan demikian, pengelolaan data induk dan anak menjadi lebih terstruktur.
