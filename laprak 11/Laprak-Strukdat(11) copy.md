@@ -1895,10 +1895,10 @@ int main() {
 ### Output Unguided 2 :
 
 ##### Output 1
-![Screenshot Output Unguided 2_1](https://github.com/mahardhikaputra469-dotcom/Mahardhika_Putra_Azlian/blob/main/laprak%209/Soal%202/Output%20soal%202.png)
+![Screenshot Output Unguided 2_1](https://github.com/mahardhikaputra469-dotcom/Mahardhika_Putra_Azlian/blob/main/laprak%2011/ungided%202/ungiuded%202(2)%20output.png)
 
 ##### Output 2
-![Screenshot Output Unguided 2_2](https://github.com/mahardhikaputra469-dotcom/Mahardhika_Putra_Azlian/blob/main/laprak%209/Soal%202/Output%20soal%202.png)
+![Screenshot Output Unguided 2_2](https://github.com/mahardhikaputra469-dotcom/Mahardhika_Putra_Azlian/blob/main/laprak%2011/ungided%202/ungiuded%202(1)%20output%20.png)
 
 
 penjelasan unguided 2 Berdasarkan implementasi program, Circular Doubly Linked List merupakan struktur data yang menghubungkan setiap elemen melalui pointer next dan prev secara dua arah dan melingkar. Program ini menerapkan operasi insert, delete, pencarian berdasarkan NIM, dan menampilkan data mahasiswa. Dengan demikian, pengelolaan data dapat dilakukan secara lebih fleksibel.
