@@ -402,6 +402,7 @@ int main()
 }
 ```
 kesimpulan Program ini ADT Graph berhasil mengimplementasikan graph tidak berarah menggunakan struktur linked list dengan representasi Adjacency List. Program dapat menambahkan, menghubungkan, memutuskan hubungan, dan menghapus simpul beserta edge yang terhubung. Selain itu, program menerapkan algoritma BFS menggunakan Queue dan DFS menggunakan Stack untuk melakukan penelusuran graph. Hasil pengujian menunjukkan bahwa operasi pengelolaan dan penelusuran graph dapat berjalan sesuai fungsinya.
+
 ## Unguided 
 
 ### 1. 
@@ -569,7 +570,7 @@ int main() {
 ### Output Unguided 1 :
 
 ##### Output 1
-![Screenshot Output Unguided 1_1](https://github.com/mahardhikaputra469-dotcom/Mahardhika_Putra_Azlian/blob/main/laprak%209/soal%20modul%201/output%201.png)
+![Screenshot Output Unguided 1_1](https://github.com/mahardhikaputra469-dotcom/Mahardhika_Putra_Azlian/blob/main/laprak%2014/unguided%201/Output%20unguided%201.png)
 
 
 penjelasan unguided 1 Program ADT Graph berhasil dibuat menggunakan linked list untuk menyimpan simpul dan hubungan antarsimpul. Program dapat membuat graph, menambahkan simpul, menghubungkan simpul, serta menampilkan informasi graph sesuai ilustrasi soal.
@@ -772,11 +773,7 @@ int main() {
 ### Output Unguided 2 :
 
 ##### Output 1
-![Screenshot Output Unguided 2_1](https://github.com/mahardhikaputra469-dotcom/Mahardhika_Putra_Azlian/blob/main/laprak%209/Soal%202/Output%20soal%202.png)
-
-##### Output 2
-![Screenshot Output Unguided 2_2](https://github.com/mahardhikaputra469-dotcom/Mahardhika_Putra_Azlian/blob/main/laprak%209/Soal%202/Output%20soal%202.png)
-
+![Screenshot Output Unguided 2_1](https://github.com/mahardhikaputra469-dotcom/Mahardhika_Putra_Azlian/blob/main/laprak%2014/unguided%202/Output%20unguided%202.png)
 
 penjelasan unguided 2 Program DFS berhasil melakukan penelusuran graph secara mendalam menggunakan rekursi. Atribut visited digunakan untuk menandai simpul yang telah dikunjungi agar tidak terjadi pengulangan.
 
@@ -986,10 +983,7 @@ int main() {
 ### Output Unguided 2 :
 
 ##### Output 1
-![Screenshot Output Unguided 2_1](https://github.com/mahardhikaputra469-dotcom/Mahardhika_Putra_Azlian/blob/main/laprak%209/Soal%202/Output%20soal%202.png)
-
-##### Output 2
-![Screenshot Output Unguided 2_2](https://github.com/mahardhikaputra469-dotcom/Mahardhika_Putra_Azlian/blob/main/laprak%209/Soal%202/Output%20soal%202.png)
+![Screenshot Output Unguided 2_1](https://github.com/mahardhikaputra469-dotcom/Mahardhika_Putra_Azlian/blob/main/laprak%2014/unguided%203/Output%20unguided%203.png)
 
 penjelasan unguided 3 Program BFS berhasil melakukan penelusuran graph berdasarkan tingkat kedekatan simpul menggunakan Queue. Atribut visited digunakan untuk memastikan setiap simpul hanya dikunjungi satu kali.
 
